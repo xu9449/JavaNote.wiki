@@ -2,7 +2,7 @@ Welcome to the JAVA wiki!
 # Laioffer Coding Track
 ## 07/11 
 ### sorting algorithm
-'
+
 
     public class SelectionSort{ //java
     public void selectionSort(int[] array){
@@ -22,6 +22,5 @@ Welcome to the JAVA wiki!
         array[j] = temp;
       }
     }
-}    
+   }    
 
-'
