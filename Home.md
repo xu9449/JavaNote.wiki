@@ -2,7 +2,7 @@ Welcome to the JAVA wiki!
 # Laioffer Coding Track
 ## 07/11 
 ### sorting algorithm
-<p> public class SelectionSort{
+<p> public class SelectionSort{ //java
     public void selectionSort(int[] array){
       // corner case
       if ( array == null || array.length < 0){
