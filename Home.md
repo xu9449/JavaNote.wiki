@@ -21,6 +21,6 @@ Welcome to the JAVA wiki!
         array[minValueIndex] = array[j];
         array[j] = temp;
       }
-    }
-   }    
+        }  
+     }    
 
