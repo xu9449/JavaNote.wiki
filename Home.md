@@ -4,7 +4,7 @@ Welcome to the JAVA wiki!
 ### sorting algorithm
 '
 
-public class SelectionSort{ //java
+    public class SelectionSort{ //java
     public void selectionSort(int[] array){
       // corner case
       if ( array == null || array.length < 0){
