@@ -2,7 +2,8 @@ Welcome to the JAVA wiki!
 # Laioffer Coding Track
 ## 07/11 
 ### sorting algorithm
-'''java
+'''   
+
 public class SelectionSort{ //java
     public void selectionSort(int[] array){
       // corner case
@@ -21,5 +22,6 @@ public class SelectionSort{ //java
         array[j] = temp;
       }
     }
-} 
+}    
+
 '''
