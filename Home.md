@@ -6,7 +6,7 @@ Welcome to the JAVA wiki!
 Selection Sort
 
 
-        
+'''Java        
 public class SelectionSort{ //java
     public void selectionSort(int[] array){
       // corner case
@@ -26,9 +26,12 @@ public class SelectionSort{ //java
       }
         }  
      }  
-
+'''
 Merge Sort:
-  public class Solution {
+
+'''java
+      
+public class Solution {
   public int[] mergeSort(int[] array) {
     // check null array first.
     if( array == null || array.length == 0){
@@ -75,3 +78,4 @@ Merge Sort:
     }  
     
 }
+'''
