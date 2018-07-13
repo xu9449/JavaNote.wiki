@@ -1,4 +1,5 @@
-Welcome to the JAVA wiki!# JAVA Study  
+Welcome to the JAVA wiki!  
+# JAVA Study  
 ##基础知识  
 1.  [笔记](基础1笔记)  
 1.1 Primive Types    
