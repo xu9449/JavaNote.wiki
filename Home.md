@@ -22,7 +22,8 @@ Welcome to the JAVA wiki!# JAVA Study
 4.3 Variables and their scopes  
 4.4 Objects, references, and null  
 4.5 Array vs. objects  
-5. Sorting Algorithms  
+5. [笔记](基础5笔记)  
+5.1 Sorting Algorithms  
 6. Sorting Algorithms(QuickSort)  
 6.3 Rainbow sort()  
 7.  Recursion, Queue, Stack
