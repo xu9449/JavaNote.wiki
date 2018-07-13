@@ -40,6 +40,7 @@ Welcome to the JAVA wiki!
 
     
 ##正式内容  
+1.[笔记](正式1笔记)
 17.[笔记](正式17笔记)  
 18. [笔记](正式18笔记)      
 18.1 Recursion II 
