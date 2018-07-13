@@ -16,7 +16,7 @@ Welcome to the JAVA wiki!# JAVA Study
 3.2 Main Function  
 3.3 The object-Oriented paradigm in Java  
 3.4 Java "Hello World" 2: The more you should know
-4.  
+4.  [笔记](基础4笔记)  
 4.1 Stacks and Heaps  
 4.2 Java Parameter Passing  
 4.3 Variables and their scopes  
