@@ -1,6 +1,6 @@
 Welcome to the JAVA wiki!# JAVA Study
 ##基础知识  
-[1.](基础1笔记) 
+1. [Note](基础1笔记）
 1.1 Primive Types    
 1.2 Operators and Precedence  
 2.  
