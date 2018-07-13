@@ -3,7 +3,7 @@ Welcome to the JAVA wiki!# JAVA Study
 1.  [笔记](基础1笔记)  
 1.1 Primive Types    
 1.2 Operators and Precedence      
-2.  [笔记](基础2笔记）  
+2.  [笔记2](基础2笔记）  
 2.1 Conditional  
 2.2 Loop  
 2.3 Functions    
