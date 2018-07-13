@@ -24,9 +24,11 @@ Welcome to the JAVA wiki!# JAVA Study
 4.5 Array vs. objects  
 5. [笔记](基础5笔记)  
 5.1 Sorting Algorithms  
-6. Sorting Algorithms(QuickSort)  
+6. [笔记](基础6笔记)  
+6.1 Sorting Algorithms(QuickSort)    
 6.3 Rainbow sort()  
-7.  Recursion, Queue, Stack
+7.  [笔记](基础7笔记)  
+7.1 Recursion, Queue, Stack
 
 
 
