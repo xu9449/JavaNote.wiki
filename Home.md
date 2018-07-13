@@ -7,7 +7,7 @@ Welcome to the JAVA wiki!# JAVA Study
 2.1 Conditional  
 2.2 Loop  
 2.3 Functions    
-3.  
+3.  [笔记](基础3笔记)  
 3.1 Array  
 3.1.1 1-D Array  
 3.1.2 Quiz  
