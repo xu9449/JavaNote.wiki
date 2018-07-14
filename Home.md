@@ -7,7 +7,7 @@ Welcome to the JAVA wiki!
 2.  [笔记](基础2笔记)   
 2.1 Conditional  
 2.2 Loop  
-2.3 Functions    
+2.3 Functions      
 3.  [笔记](基础3笔记)  
 3.1 Array  
 3.1.1 1-D Array  
@@ -40,7 +40,7 @@ Welcome to the JAVA wiki!
 
     
 ##正式内容    
-1.[笔记](正式1笔记)
+1.[笔记](正式1笔记)  
 3. [笔记](正式3笔记)  
 3.1 Queue & Stack    
 17.[笔记](正式17笔记)  
