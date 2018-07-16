@@ -30,7 +30,9 @@ Welcome to the JAVA wiki!
 6.3 Rainbow sort()  
 7.  [笔记](基础7笔记)  
 7.1 Recursion, Queue, Stack  
-7.2 [a^b的四种方式](a^b)
+7.2 [a^b的四种方式](a^b)  
+8. [笔记](基础8笔记)
+8.1 Queue & Linked List
 
 
 
