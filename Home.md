@@ -42,7 +42,8 @@ Welcome to the JAVA wiki!
     
 ##正式内容    
 1. [笔记](正式1笔记)  
-2. [笔记](正式2笔记)
+2. [笔记](正式2笔记)  
+[PracticeClass2： Classes, objects, and references II](练习2笔记)
 3. [笔记](正式3笔记)    
 3.1 Queue & Stack    
 17. [笔记](正式17笔记)  
