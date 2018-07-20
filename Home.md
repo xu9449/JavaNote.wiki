@@ -34,7 +34,7 @@ Welcome to the JAVA wiki!
 8. [笔记](基础8笔记)  
 8.1 Queue & Linked List  
 9. [笔记](LinkedList)  
-9.1 LinkedList
+9.1 LinkedList （未完待续）
 10. [笔记](基础10笔记)
 9.1 Binary Search
 
