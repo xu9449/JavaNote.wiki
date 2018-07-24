@@ -36,7 +36,8 @@ Welcome to the JAVA wiki!
 9. [笔记](LinkedList)  
 9.1 LinkedList （未完待续）
 10. [笔记](基础10笔记)
-9.1 Binary Search
+10.1 Binary Search  
+11. [笔记](基础11笔记)  
 
 
 
