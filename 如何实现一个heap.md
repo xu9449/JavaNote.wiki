@@ -1,4 +1,5 @@
-`public class HeapMin1 {
+`  
+public class HeapMin1 {
 
 
 	private int[] Heap;
@@ -82,7 +83,5 @@
 			position = smallestchild;
 		}
 	}
-	
-
-
 }
+'
