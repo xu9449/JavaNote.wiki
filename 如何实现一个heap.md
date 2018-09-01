@@ -1,7 +1,5 @@
 `  
 public class HeapMin1 {
-
-
 	private int[] Heap;
 	private int maxsize;
 	private int size;
@@ -26,9 +24,7 @@ public class HeapMin1 {
 	private int leftchild(int pos) {
 		return 2 * pos;
 	}
-	
 
-	
 	private int parent(int pos) {
 		return pos/2;
 	}
@@ -52,16 +48,14 @@ public class HeapMin1 {
 			swap(current, parent(current));
 			current = parent(current);
 		}
-	}
-	
+	}	
 	public void print() {
 		int i;
 		for (i = 1; i <=size; i++) 
 			System.out.print(Heap[i] + " ");
 		System.out.println();
 		
-}
-	
+}	
 	public int removemin() {
 		swap(1, size);
 		size--;
@@ -83,5 +77,5 @@ public class HeapMin1 {
 			position = smallestchild;
 		}
 	}
-}
+}  
 '
