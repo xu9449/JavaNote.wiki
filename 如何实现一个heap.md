@@ -54,8 +54,8 @@ public class HeapMin1 {
 		for (i = 1; i <=size; i++) 
 			System.out.print(Heap[i] + " ");
 		System.out.println();
-		
-}	
+		  }  
+	
 	public int removemin() {
 		swap(1, size);
 		size--;
