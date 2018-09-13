@@ -1,7 +1,7 @@
 Note to be collect   
   基础课   
 取整
-Is Prime Number [JAVA](https://github.com/xu9449/Interesting-Algorithm-_-Java/blob/master/Laioffer%20Code/selectionSort) 
+Is Prime Number [JAVA]() 
 string concatenation  
 取反 补码加1  
 arithmetic shift right  
@@ -28,7 +28,8 @@ N个元素的N！种可能排列只需要log(n!)就排查完了 log(n!)~nlogn
       
 试听01   
 1.Sorting Alogorithms  
-  1.1 Selection Sort （JAVA）  
+  1.1 Selection Sort [JAVA](https://github.com/xu9449/Interesting-Algorithm-_-Java/blob/master/Laioffer%20Code/selectionSort)  
+  
     1.1.2 Fibonacci （JAVA）  
     1.1.3 Use 3 stacks to implement sorting   
   1.2 Merge Sort （JAVA） 
