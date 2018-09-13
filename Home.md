@@ -1,5 +1,13 @@
 Note to be collect   
-  基础课   
+基础课01  
+看教案补齐内容  
+  
+基础课02   
+什么时候 for 循环和 while 循环不一样  
+出现 continue 不等价
+continue 跳过当前循环节  
+
+   
 取整
 Is Prime Number [JAVA]() 
 string concatenation  
