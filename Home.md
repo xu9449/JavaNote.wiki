@@ -122,4 +122,12 @@ Welcome to the JAVA wiki!
 18.2 practice problems [笔记](正式练习18)  
 15 Practice class 15  
 15.1 [笔记](PC15)  
-16. [OOD4](笔记)
+16. [OOD4](笔记) . 
+  
+### Practice class 12  
+介绍java doc   
+e.p Queue （双头加减数据）  
+<E> 范型    
+super interface  
+blocking  为thread作准备  
+为什么是有个known？  父母已知 孩子未知  
