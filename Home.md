@@ -122,8 +122,8 @@ Welcome to the JAVA wiki!
 18.2 practice problems [笔记](正式练习18)  
 15 Practice class 15  
 15.1 [笔记](PC15)  
-16. [OOD4](笔记) . 
-  
+16. [OOD4](笔记)   
+```
 ### Practice class 12  
 介绍java doc     
 （1）Interface
@@ -138,3 +138,4 @@ e.p LinkedList
 Java 不允许多继承（不可extends 多class） 允许implement 多 interfaces  
 为什么继承多个类会有问题？  菱形继承  
   
+```
