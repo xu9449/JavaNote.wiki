@@ -1,7 +1,7 @@
 Note to be collect   
   基础课   
 取整
-Is Prime Number （JAVA） 
+Is Prime Number [JAVA](https://github.com/xu9449/Interesting-Algorithm-_-Java/blob/master/Laioffer%20Code/selectionSort) 
 string concatenation  
 取反 补码加1  
 arithmetic shift right  
