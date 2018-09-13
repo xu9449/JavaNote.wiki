@@ -125,9 +125,16 @@ Welcome to the JAVA wiki!
 16. [OOD4](笔记) . 
   
 ### Practice class 12  
-介绍java doc   
+介绍java doc     
+（1）Interface
 e.p Queue （双头加减数据）  
 <E> 范型    
 super interface  
 blocking  为thread作准备  
 为什么是有个known？  父母已知 孩子未知  
+Method Summary 最有用  
+（2） 类  
+e.p LinkedList  
+Java 不允许多继承（不可extends 多class） 允许implement 多 interfaces  
+为什么继承多个类会有问题？  菱形继承  
+  
