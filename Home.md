@@ -138,4 +138,38 @@ e.p LinkedList
 Java 不允许多继承（不可extends 多class） 允许implement 多 interfaces  
 为什么继承多个类会有问题？  菱形继承  
   
-```
+``` . 
+
+```   
+0913 ood 1 . 
+什么是很好的code  
+先理解清楚很简单的几个点，  理解 换位思考   
+1）首先做对  
+2）站在code使用者去看待这个code ，写出来的大部分的code 有什么作用的  
+大部分是被调用的功能接口  用户到底是谁？ 其实是别人的或者自己的程序   
+API binary search input？   
+用户只知道 inout array 和 target  
+不知道 begin 和 end  
+3）站在将来的角度 对程序进行审查    
+可扩展性  
+最终扩展你的code的可能不是你自己    
+Interface 怎么把握API  
+2.1 Basic Concepts  
+Class and Object  
+final 简化流程  但是考虑到 如果保留很长时间 存在修改的可能  
+static  class层面的一个属性  
+联系usecase联系assumption  
+2.2 Data Encapsulation 封装性  
+internal implement  
+多个member field 来表达  
+更容易改它 要藏起来   
+public 基本就是method  对于这些api 严肃对待  
+  
+2.3 Inheritance, Interface, Abstract Class  
+interface 不涉及具体实现情况  
+定义interface 专注于   不要思考怎么实现  
+没法引入 instance  
+阅读abstract class （ ）  
+abstracr clsass 不能实例化， 不能new  
+ 
+
