@@ -153,3 +153,86 @@ interface不可以被new
  
   
 ```
+
+```  
+Practice Class 15 Integers and strings  
+most significant bit  
+there is no unsigned type in Java  
+负数  用补码  
+三步 1） 正数写出来 2）按位取反  3）加一  
+为什么叫2的补码？  正负相加得 1后面32个零  
+取反不加一  1的补码 反过来是32个1  
+求出源码之后不可考虑符号位  
+为什么不能直接改符号位？  只有加法器  没有减法器    
+移位   
+左移 一种  右移 两种  
+>>> vs. >>  
+signed  shift 补1  arithmetical  
+unsigned shift 补0  logical 
+ 哪个更接近除以2  signed 算数右移
+unsigned 直接变成正了    
+Example  :  
+向-无穷大取整 还是-1  右移大概是相当于 /2 /3  
+Autoboxing and unboxing  
+Primitive type Vs. Wrapper class  
+Immutable  
+能用基本数据类型 最好不用 wrapper class  （Extra Overhead）  
+每次加一个新的object  
+Autoboxing  
+自动的类型转化  
+能够把基本数据类型转化为autoclass  基本类型转化为带wrapper的  
+Unboxing  
+相反  
+immutable 不容易出错  
+所有的算数运算都是只能作用于基本类型    
+“==”可以作用于类  两端都是类 比的是地址 一端是基本数据类型 要unboxing  
+为何两个都是类 127 的时候“==”比的是地址 都是true  “128”  false  
+dirty  constant pool 地址是相等的 -128 到 127 超过了要create一个object  
+int[] vs. integer[]可以转换  
+int[] array  integer[] array 不可以转换  
+Comparators revisited  
+---  
+“==” 慎用  
+== 不可以比较两个 integer  
+正确  
+1） return i1.compareTo(i2);  
+2)  if(i1.equals(i2)){} .equals 比的是value  
+3)  if( i1.intValue() == i2.intValue()){}  
+4 -if(i1 < i2).. if(i1>i2) return 1; return 0  （推荐）
+Bad:  
+return i1 - i2 (不可以解决overflow 问题）   
+Strings  
+---  
+final  
+offset开始到count之后的数  
+Creat string  
+常量池  
+new string 就不相等  
+编译的时候做（两个string相加） 为什么？  
+主要用处 ： 大公司的code有行数限制  一行太长了  变成两个   
+char 【】array转化为string 直接new string 就可以传过去  
+Immutability  
+string。length() vs array.length  
+为什么array 是成员变量 string 是成员函数  其他事size？ 历史遗留问题  
+concatenate string  只要有一边是string 就用string形式加法  转化另一边  
+时间复杂度 concat create 一个新的string object 相单于从内部新建 char array  所以for loop  
+m + n  
+  
+Converting Number to /from Strings  
+string si = i + "";
+
+wrapper classs  
+si = integer.toString();  
+si String.valueOf(integer); 更安全 帮你检查null return null  
+  
+Chars and substring  
+为什么offset dirty  
+前闭后开  
+  
+string-builder  string-buffer  
+
+
+ 
+
+
+ 
