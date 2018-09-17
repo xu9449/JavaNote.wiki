@@ -230,6 +230,9 @@ Chars and substring
 前闭后开  
   
 string-builder  string-buffer  
+  
+Class 16 . 
+char/Int Conversation . 
 
 
  
