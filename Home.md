@@ -234,6 +234,9 @@ string-builder  string-buffer
 Class 16 . 
 char/Int Conversation . 
 
+class 17 . 
+inheritance . 
+extends person 扩展  不管 public和private都继承的  
 
  
 
