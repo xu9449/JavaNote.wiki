@@ -39,6 +39,8 @@ raw type
 ### 通配符的使用 wildcard    
 没有继承关系 如果鸡蛋盒和鸡盒  
 本质上都是list  
+？super（lower bounded wildcard）  
+
 
 
 
