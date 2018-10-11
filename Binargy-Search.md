@@ -22,4 +22,14 @@
 
 ```
 
-二维：  
+二维矩阵：
+solution 1 : 
+Time = O(log m + log n)  
+solution 2 : 
+将二维变为一维的  
+index >> ( row, col )  
+row = index / col 
+col = index % col  
+Time = log(mn)  
+
+
