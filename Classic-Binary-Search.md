@@ -30,3 +30,5 @@ Solution1:
 
 解决方案 ： 不可以将right = mid；这样因为java 进位的问题，在最后的一位数永远也达不到，所以应该while（left <= right)  
 且 right = mid + 1；
+
+而且忘记了，如果没有找到数字，应返回 -1；
