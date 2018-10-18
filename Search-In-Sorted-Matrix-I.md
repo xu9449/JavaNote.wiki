@@ -19,4 +19,34 @@ Solution1:
     }
 
 ```  
-Time O(n^2)  Space O(1)  
+Time O(n^2)  Space O(1)    
+
+Solution 2 : 
+两个binary search  
+findrows & findcols  
+
+Solution3 :   
+2D 转 1D   
+```
+    public int[] binarySearchMatrix(int[][] array, int target) {
+        int rows = array.length;
+        int columns = array[0].length;
+
+        int left = 0;
+        int right = rows * columns - 1;
+        while (left <= right) {
+            int mid = left + (right - left / 2);
+            int row = right / rows;
+            int col = right % rows;
+            if (array[row][col] == target) {
+                return new int[]{row, col};
+            } else if (array[row][col] < target) {
+                left = mid + 1;
+            } else {
+                right = mid - 1;
+
+            }
+        }
+return new int[] {-1, -1};
+    }}  
+```
