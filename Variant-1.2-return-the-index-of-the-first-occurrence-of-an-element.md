@@ -29,4 +29,24 @@ public int firstOccur(int[] array, int target) {
         return -1;
     }
 
+```  
+
+Solution2:  
+```
+while ( left < right -1 ) {
+     int mid = left + (right - left) + 2;
+     if ( array[mid] >= target) {
+        right = mid;
+     } else {
+        left = mid;
+      }
+     }
+    if (array[left] == target) {
+   return left;
+    } else if (array[right] == target) {
+    return right;
+} 
+return -1;
+}
+
 ```
