@@ -1,20 +1,33 @@
 Solution1:    
 ```
- public int[] binarySearchMatrix(int[][] array, int target) {
-        int rows = array.length;
-        int columns = array[0].length;
-        int[] result = {-1, -1};
-        for (int M = 0; M < rows; M++) {
 
-            for (int N = 0; N < columns; N++) {
-                if (array[M][N] == target) {
-                    result[0] = M;
-                    result[1] = N;
-
-                }
-
+```
+solution2 (标答):  
+```
+    public int lastOccur(int[] array, int target) {
+        if (array == null || array.length == 0) {
+            return -1;
+        }
+        int left = 0;
+        int right = array.length - 1;
+        while (left < right - 1) { // 留两个值
+            int mid = left + (right - left) / 2;
+            if (array[mid] <= target) {
+                left = mid;
+            } else {
+                right = mid;
             }
         }
-        return result;
-    }
-```
+
+        if (array[right] == target) {
+                return right;
+            } else if (array[left] == target) {
+                return left;
+            }
+
+
+
+        return -1;
+        }  
+```  
+注意 后面对两个数的处理是在于 while 循环之后，否则进入无限循环
