@@ -1,26 +1,32 @@
 Solution  
 ```
-public int binarySearch(int[] array, int left, int right, int target) {
-        if (array == null || array.length == 0) {
-            return -1;
-        }
-        while (left < right - 1) { // 留两个值
+public int firstOccur(int[] array, int target) {
+    int left = 0;
+        int right = array.length - 1;
+
+
+        while (left <= right) {
+
             int mid = left + (right - left) / 2;
-            if (array[mid] == target) {
-                right = mid;
 
-            } else if (array[mid] < target) {
-                left = mid;// left = mid + 1 也是对的
-            } else {
-                right = mid; // right = mid - 1 
+            if (array[mid] == target) {
+                if (mid == 0){
+                    return mid;
+                }else if ( array[mid - 1] == array[mid]){
+                    right = mid -1;
+                }else{
+                    return mid;
+                }
             }
+                if (array[mid] < target) {
+                    left = mid + 1;
+                } else {
+                    right = mid - 1;
+                }
+
 
         }
-
-        if ()
-            return left;
-        else if ()
-            return right;
-        else return -1;
+        return -1;
+    }
 
 ```
