@@ -1,4 +1,5 @@
-Solution1:  
+Solution1:    
+```
  public int[] binarySearchMatrix(int[][] array, int target) {
         int rows = array.length;
         int columns = array[0].length;
