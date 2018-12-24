@@ -1,11 +1,11 @@
-Note to be collect   
-基础课01  
+## 基础课01  
 看教案补齐内容  
   
-基础课02   
-什么时候 for 循环和 while 循环不一样  
-出现 continue 不等价
-continue 跳过当前循环节  
+## 基础课02   
+### 控制语句
+问： 什么时候 for 循环和 while 循环不等价？ 
+出现 continue 不等价， continue 跳过当前循环节， for 的条件加一在程序首，while 会直接跳过，进入死循环。  
+### Functions  
 
    
 取整
