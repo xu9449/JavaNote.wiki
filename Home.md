@@ -5,7 +5,13 @@
 ### 控制语句
 问： 什么时候 for 循环和 while 循环不等价？ 
 出现 continue 不等价， continue 跳过当前循环节， for 的条件加一在程序首，while 会直接跳过，进入死循环。  
-### Functions  
+### Functions    
+* modifier （修饰符 = visibility修饰符 + 其他类型修饰符（synchronize）） 
+* return type  
+* name of the method  
+* list of parameters  
+唯一不能省的是函数名  
+
 
    
 取整
