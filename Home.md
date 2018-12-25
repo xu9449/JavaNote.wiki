@@ -11,9 +11,19 @@
 * name of the method  
 * list of parameters  
 唯一不能省的是函数名  
+note 1 : What uniquely identifies a function?  
+AN: function name + the list of parameter types  
 
+note 2: 
+Order of parameter types  
+参数类型不同，顺序不同，叫做overloading ， 是可以存在的， 不会产生歧义。  
 
-   
+note 3:  
+return type cannot be used to identify which function to use.  
+
+  
+  
+
 取整
 Is Prime Number [JAVA]() 
 string concatenation  
