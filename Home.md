@@ -1,37 +1,4 @@
-## 基础课01  
-看教案补齐内容  
-  
-## 基础课02   
-### 控制语句
-问： 什么时候 for 循环和 while 循环不等价？ 
-出现 continue 不等价， continue 跳过当前循环节， for 的条件加一在程序首，while 会直接跳过，进入死循环。  
-### Functions    
-* modifier （修饰符 = visibility修饰符 + 其他类型修饰符（synchronize）） 
-* return type  
-* name of the method  
-* list of parameters  
-唯一不能省的是函数名  
-note 1 : What uniquely identifies a function?  
-AN: function name + the list of parameter types  
 
-note 2: 
-Order of parameter types  
-参数类型不同，顺序不同，叫做overloading ， 是可以存在的， 不会产生歧义。  
-
-note 3:  
-return type cannot be used to identify which function to use.  
-
-  
-  
-
-取整
-Is Prime Number [JAVA]() 
-string concatenation  
-取反 补码加1  
-arithmetic shift right  
-logical shift right (not consider anything, just fills in from the left with 0s)  
-Type Conversion
-哥德巴赫猜想 （JAVA） 
 3. Array
 Calculate the maximum value of an array  (Java)
 增强for循环 
