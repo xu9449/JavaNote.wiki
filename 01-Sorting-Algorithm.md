@@ -1,3 +1,8 @@
+Array  
+Array 物理-1）连续 2） 随机访问  
+计算机内存分为：  
+3 中 sorting Algorith 
+
 Selection Sort   
 [Code](https://github.com/xu9449/Interesting-Algorithm-_-Java/blob/master/Laioffer%20Code/selectionSort)  
   
