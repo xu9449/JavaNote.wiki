@@ -1,5 +1,6 @@
-Classic Binary Search   
-`public class Solution {
+Classic Binary Search     
+``` 
+public class Solution {
  public int binarySearch (int[] array, int target) {
         if (array.length == 0 || array == null) {
             return -1;
@@ -22,4 +23,7 @@ Classic Binary Search
 
         return -1;
    }
-}`
+} . 
+```   
+Time O(logn)
+Space O (logn)
