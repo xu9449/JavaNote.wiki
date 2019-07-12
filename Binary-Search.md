@@ -121,6 +121,41 @@ public class Solution {
   }   
 ```    
 Time: O(log(n) + k)  
-
+Variant 1.5  
+smallest element that is larger than a target number  
+```
+public class Solution {
+  public int smallestElementLargerThanTarget(int[] array, int target) {
+    if (array == null || array.length == 0) {
+      return -1;
+    }
+    int result = binarySearch(array, target);   
+    return result;
+  }  
+  public int binarySearch(int[] array, int target) {
+    int left = 0;
+    int right = array.length - 1;
+    int mid = left; 
+    while (left < right - 1) {
+    mid = left + (right - left) / 2; 
+    if (array[mid] > target) {
+      right = mid;
+    }
+    if (array[mid] <= target) {
+      left = mid;
+    }
+    }
+    
+    if (array[mid] < target) {
+      return -1;
+    }else if (array[mid] == target) {
+      return mid + 1;}
+      else return mid;  
+  }
+}
+// 死循环
+// 判断错误
+```  
+Time: O(logn)  
 
 
