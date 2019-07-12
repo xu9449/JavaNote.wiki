@@ -1,4 +1,4 @@
-Classic Binary Search     
+# Classic Binary Search     
 ``` 
 public class Solution {
  public int binarySearch (int[] array, int target) {
@@ -25,5 +25,57 @@ public class Solution {
    }
 } . 
 ```   
-Time O(logn)
-Space O (logn)
+Time O(logn)   
+Space O (logn) . 
+  
+---  
+  
+## Variant 1.0 Apply binary search in 2D space   
+Solution 1:   
+两个binary search   
+Time O(logmn)  
+Solution2:     
+将其换为一维，然后进行binary search  
+Time O（log mn）  
+  
+## Follow up：  
+1. Leetcode - 240 Search a 2D Matrix II
+https://leetcode.com/problems/search-a-2d-matrix-ii/    
+一个while 循环   
+2. 三维矩阵  
+
+## Variant 1.1 Closest to the target  
+```   
+public class Solution {
+  public int closest(int[] array, int target) {
+        if (array == null || array.length == 0) {
+            return -1;
+        }
+        int left = 0;
+        int right = array.length - 1;
+        while (left < right - 1) { 
+            int mid = left + (right - left) / 2;
+            if (array[mid] == target) {
+                return mid;
+
+            } else if (array[mid] < target) {
+                left = mid;
+            } else {
+                right = mid;
+            }
+        }
+        if (Math.abs(array[left] - target) <= Math.abs(array[right] - target))
+        { return left;
+        }
+        else{
+            return right;
+        }
+    }
+}
+```
+此处注意left 和 right 边界条件，因为需要留两个元素，所以 while（left < right - 1）  
+Time: O (logn)  
+
+## Variant 1.2 First Occurrence  
+## Variant 1.3 Last Occurence  
+   
