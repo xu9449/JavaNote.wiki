@@ -11,7 +11,7 @@ Space = O(b)
 
 更好的solution：  
 ```
-public int aaa(int a, int b) {
+public int cal(int a, int b) {
    if (b == 0 || b == 1)  
       return a; // 可以不写 base 后面
    else
@@ -24,7 +24,7 @@ Space = O(log b)
 
 更好更好的solution ；  
 ```
-public int aaa(int a, int b) {
+public int cal(int a, int b) {
    if (b == 0)  
       return 1; // 可以不写 base 后面
    
